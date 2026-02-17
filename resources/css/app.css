@@ -1,0 +1,22 @@
+:root {
+    --bg: #f4f7fb;
+    --text: #14253f;
+    --line: #d4deea;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #eef4ff, var(--bg));
+    color: var(--text);
+}
+
+h1, h2, h3 {
+    letter-spacing: 0.2px;
+}
+
+code {
+    background: #e8eef8;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 2px 6px;
+}

@@ -1,0 +1,13 @@
+body {
+    background: linear-gradient(180deg, #fff7ed, #fffaf4);
+}
+
+#load-chart {
+    margin: 10px 0;
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: #ea580c;
+    color: #fff;
+    cursor: pointer;
+}
